@@ -37,3 +37,9 @@ Agent workflow skills and references used across these projects:
 
 - **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), MIT): `tdd`, `code-review`, `diagnosing-bugs`, `writing-for-agents`, and `improve-codebase-architecture`, plus the [Dictionary of AI Coding](https://github.com/mattpocock/dictionary-of-ai-coding) reference.
 - **Lauren Tan (`@poteto`)** ([poteto/plugins](https://github.com/poteto/plugins), MIT): `unslop` prose-editing skill from `pstack`.
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Thank_You!-059669?style=flat" alt="Thank You!" />
+</p>
