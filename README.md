@@ -30,3 +30,10 @@ Contact: TimboMakes@proton.me
 | R3F GLB Studio (v1.2) | Custom React Three Fiber inspector and workflow plugin for testing `.glb` files and asset packs. Drag and drop a model or folder to check triangle counts, lighting pedestals, and HDR bloom, then grab PNG snapshots. | [Launch 3D Viewer](https://timbomakes.github.io/r3f-glb-studio/) |
 | Low-Poly Forest Pack V3 | Six low-poly forest props modeled in Blender 5.1 and Draco-compressed via headless CLI from 391 KB down to 154 KB total, live inside R3F GLB Studio. | [Inspect 6-Prop Pack](https://timbomakes.github.io/r3f-glb-studio/?pack=low-poly-forest) |
 | MagicaVoxel to Blender to R3F Pipeline | Automated headless pipeline that converts 6,882 voxels into a watertight 27.4 KB Draco `.glb` (1 draw call, 14,612 tris) with a 256x1 palette texture and selective emissive bloom. | [Inspect in 3D Viewer](https://timbomakes.github.io/r3f-glb-studio/?pack=voxel-showcase) |
+
+## Credits
+
+Agent workflow skills and references used across these projects:
+
+- **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), MIT): `tdd`, `code-review`, `diagnosing-bugs`, `writing-for-agents`, and `improve-codebase-architecture`, plus the [Dictionary of AI Coding](https://github.com/mattpocock/dictionary-of-ai-coding) reference.
+- **Lauren Tan (`@poteto`)** ([poteto/plugins](https://github.com/poteto/plugins), MIT): `unslop` prose-editing skill from `pstack`.
