@@ -1,6 +1,6 @@
 # Hi, I'm TimboMakes
 
-I build web apps, 3D games, and maker tools using AI-accelerated workflows and 3D pipelines. My background is graphic design, IST and business administration (Penn State World Campus), e-commerce, and live media. I do not write code by hand. I direct the product, UX, visual feel, and systems so rough ideas and messy no-code setups turn into working demos fast.
+I build web apps, 3D games, and Maker Tools using AI-accelerated workflows and 3D pipelines. My background is Graphic Design, IST and Business Administration, e-commerce, and Live Media. I do not write code by hand. I direct the product, UX, visual feel, and systems so rough ideas and messy no-code setups turn into working demos fast.
 
 Right now I am focused on converting Google Sheets and AppSheet tools into real web apps, taking Dragon Trap toward a full Steam release, and packaging the plugins and 3D packs I use so other builders can pick them up.
 
